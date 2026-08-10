@@ -53,6 +53,7 @@ function renderTable() {
       <td>${fmt.usd(m.cost_per_pass_usd)}</td>
       <td>${fmt.num(m.judgment, 2)}</td>
       <td>${fmt.pct(m.edge_case_coverage)}</td>
+      <td>${fmt.num(m.proportionality, 2)}</td>
       <td class="profile">${prof}</td>
     </tr>`;
   }).join("");
