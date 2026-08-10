@@ -131,10 +131,15 @@ function modelCard(m, id) {
     `<div>${label}: <b>${fmt.num(v, 2)}</b>
        <div class="bar" style="width:${Math.max(0, (v ?? 0) * 100).toFixed(0)}%;background:${color}"></div></div>`
   ).join("");
+  const tm = m.tool_metrics || {};
+  const tmLine = tm.avg_tool_calls_per_task != null
+    ? `Tool metrics: ${tm.avg_tool_calls_per_task} calls/task · parallel ${fmt.pct(tm.parallelism_rate)} · redundant ${fmt.pct(tm.redundancy_rate)} · retry ${fmt.pct(tm.retry_rate)}`
+    : "Tool metrics: pending (streaming runs)";
   const prof = `timeout ${fmt.pct(fp.timeout_rate)} · trap ${fmt.pct(fp.trap_rate)} · wrong ${fmt.pct(fp.wrong_rate)} · tamper ${fmt.pct(fp.tamper_rate)}`;
   return `<h3>${id}</h3>
     <p>${bars}</p>
-    <p class="muted">Failure profile: ${prof}<br>
+    <p class="muted">${tmLine}<br>
+    Failure profile: ${prof}<br>
     n=${m.n ?? "—"} runs · avg cost ${fmt.usd(m.avg_cost_usd)} · ${fmt.num(m.avg_steps, 0)} steps · ${fmt.num(m.avg_wall_sec, 0)}s · cost/pass ${fmt.usd(m.cost_per_pass_usd)}</p>`;
 }
 
