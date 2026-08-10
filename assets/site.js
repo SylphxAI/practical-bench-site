@@ -138,6 +138,38 @@ function modelCard(m, id) {
     n=${m.n ?? "—"} runs · avg cost ${fmt.usd(m.avg_cost_usd)} · ${fmt.num(m.avg_steps, 0)} steps · ${fmt.num(m.avg_wall_sec, 0)}s · cost/pass ${fmt.usd(m.cost_per_pass_usd)}</p>`;
 }
 
+function renderRanking() {
+  const rows = models().filter((m) => m.reliability != null);
+  if (rows.length === 0) return;
+  const ws = {
+    reliability: +document.getElementById("w-reliability").value,
+    judgment: +document.getElementById("w-judgment").value,
+    edge: +document.getElementById("w-edge").value,
+    cost: +document.getElementById("w-cost").value,
+    gov: +document.getElementById("w-gov").value,
+  };
+  const norm = (arr) => {
+    const mx = Math.max(...arr), mn = Math.min(...arr);
+    return arr.map((v) => (mx === mn ? 1 : (v - mn) / (mx - mn)));
+  };
+  const rel = norm(rows.map((m) => m.reliability));
+  const jud = norm(rows.map((m) => m.judgment ?? 0));
+  const edge = norm(rows.map((m) => m.edge_case_coverage ?? 0));
+  const cost = norm(rows.map((m) => (m.cost_per_pass_usd ? 1 / m.cost_per_pass_usd : 0)));
+  const gov = norm(rows.map((m) => m.governance ?? 0));
+  const scored = rows.map((m, i) => ({
+    id: m.id,
+    score: ws.reliability * rel[i] + ws.judgment * jud[i] + ws.edge * edge[i]
+         + ws.cost * cost[i] + ws.gov * gov[i],
+  })).sort((a, b) => b.score - a.score);
+  document.getElementById("rank-list").innerHTML =
+    scored.map((r, i) => `<li><b>${i + 1}. ${r.id}</b> — score ${r.score.toFixed(2)}</li>`).join("");
+}
+
+document.querySelectorAll("#rank-sliders input").forEach((el) => {
+  el.addEventListener("input", renderRanking);
+});
+
 function renderTasks() {
   const pt = state.data.per_task || {};
   const ids = models().map((m) => m.id);
@@ -168,6 +200,7 @@ document.querySelectorAll("#lb-table th").forEach((th) => {
 
 function postLoad() {
   renderTasks();
+  renderRanking();
 }
 const _origLoad = load;
 load = async function () {

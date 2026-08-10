@@ -27,3 +27,6 @@ footer a { color: var(--accent); }
 .pill { display:inline-block; padding:2px 8px; border-radius:12px; font-size:0.75rem; margin-left:6px; }
 .pill.easy { background:#dcfce7; color:#166534; }
 .pill.hard { background:#fee2e2; color:#991b1b; }
+#rank-sliders { display:flex; flex-wrap:wrap; gap:16px; margin:10px 0; }
+#rank-sliders label { display:flex; flex-direction:column; font-size:0.85rem; }
+#rank-list li { margin: 4px 0; }

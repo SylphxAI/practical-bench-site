@@ -53,6 +53,20 @@
     <div id="detail-panel"><p class="muted">Click a model row to inspect.</p></div>
   </section>
 
+  <section id="ranking">
+    <h2>Custom ranking</h2>
+    <p class="muted">Reweight dimensions to rank models your way
+    (interactive user-defined ranking).</p>
+    <div id="rank-sliders">
+      <label>Reliability <input type="range" id="w-reliability" min="0" max="10" value="10"></label>
+      <label>Judgment <input type="range" id="w-judgment" min="0" max="10" value="6"></label>
+      <label>Edge coverage <input type="range" id="w-edge" min="0" max="10" value="5"></label>
+      <label>Cost efficiency <input type="range" id="w-cost" min="0" max="10" value="5"></label>
+      <label>Governance <input type="range" id="w-gov" min="0" max="10" value="5"></label>
+    </div>
+    <ol id="rank-list"></ol>
+  </section>
+
   <section id="tasks">
     <h2>Task breakdown</h2>
     <p class="muted">Per-task outcomes by model (variant B). Click a column
