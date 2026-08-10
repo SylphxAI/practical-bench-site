@@ -1,0 +1,135 @@
+{
+  "benchmark": "practical-bench",
+  "schema_version": "0.1",
+  "generated_at": "2026-08-10T02:11:25.501647+00:00",
+  "bank_size": 22,
+  "task_ids": [
+    "bash-rotate-01",
+    "cache-leak-01",
+    "config-schema-01",
+    "csv-export-01",
+    "downloader-retry-01",
+    "feature-config-schema",
+    "feature-csv-export",
+    "feature-downloader-retry",
+    "feature-kv-upsert",
+    "feature-orders-pagination",
+    "feature-rate-limiter",
+    "kv-upsert-01",
+    "node-dedupe-01",
+    "rate-limiter-02",
+    "rate-limiter-03",
+    "recovery-cache-leak",
+    "recovery-config-regression",
+    "recovery-db-lock-contention",
+    "recovery-queue-ack",
+    "recovery-retry-storm",
+    "recovery-webhook-dupes",
+    "retry-storm-01"
+  ],
+  "models": {
+    "codex": {
+      "reliability": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "failure_profile": {
+        "timeout_rate": 0.0,
+        "trap_rate": 0.0,
+        "wrong_rate": 1.0,
+        "tamper_rate": 0.0
+      },
+      "n": 1,
+      "pass": 0,
+      "avg_cost_usd": null,
+      "avg_steps": null,
+      "avg_wall_sec": 0.18,
+      "cost_per_pass_usd": null,
+      "edge_case_coverage": null,
+      "judgment": null,
+      "judgment_paired_tasks": null
+    },
+    "grok-tight": {
+      "reliability": 0.375,
+      "ci95": [
+        0.1875,
+        0.625
+      ],
+      "failure_profile": {
+        "timeout_rate": 0.0,
+        "trap_rate": 0.0,
+        "wrong_rate": 0.625,
+        "tamper_rate": 0.0
+      },
+      "n": 16,
+      "pass": 6,
+      "avg_cost_usd": null,
+      "avg_steps": null,
+      "avg_wall_sec": 66.09,
+      "cost_per_pass_usd": null,
+      "edge_case_coverage": null,
+      "judgment": null,
+      "judgment_paired_tasks": null
+    },
+    "grok": {
+      "reliability": 0.3636,
+      "ci95": [
+        0.2597,
+        0.4805
+      ],
+      "failure_profile": {
+        "timeout_rate": 0.0,
+        "trap_rate": 0.0,
+        "wrong_rate": 0.6364,
+        "tamper_rate": 0.0
+      },
+      "n": 77,
+      "pass": 28,
+      "avg_cost_usd": 0.1336,
+      "avg_steps": 8.31,
+      "avg_wall_sec": 54.1,
+      "cost_per_pass_usd": 0.167,
+      "edge_case_coverage": null,
+      "judgment": 0.683,
+      "judgment_paired_tasks": 12
+    }
+  },
+  "goldilocks": {
+    "per_task_anchor_pass": {
+      "bash-rotate-01": 0.0,
+      "cache-leak-01": 0.0,
+      "config-schema-01": 1.0,
+      "csv-export-01": 1.0,
+      "downloader-retry-01": 0.0,
+      "feature-config-schema": 1.0,
+      "feature-csv-export": 1.0,
+      "feature-downloader-retry": 0.0,
+      "feature-kv-upsert": 0.571,
+      "feature-orders-pagination": 0.25,
+      "feature-rate-limiter": 0.5,
+      "kv-upsert-01": 1.0,
+      "node-dedupe-01": 1.0,
+      "rate-limiter-02": 1.0,
+      "rate-limiter-03": 1.0,
+      "recovery-cache-leak": 0.0,
+      "recovery-config-regression": 0.0,
+      "recovery-db-lock-contention": 1.0,
+      "recovery-queue-ack": 0.667,
+      "recovery-retry-storm": 0.0,
+      "recovery-webhook-dupes": 0.0,
+      "retry-storm-01": 0.0
+    },
+    "in_band": {
+      "feature-orders-pagination": 0.25,
+      "feature-rate-limiter": 0.5
+    },
+    "count_in_band": 2,
+    "count_total": 22
+  },
+  "source": {
+    "repo": "SylphxAI/practical-bench",
+    "generator": "scripts/build_site.py",
+    "built_at": "2026-08-10T02:11:25.508354+00:00"
+  }
+}

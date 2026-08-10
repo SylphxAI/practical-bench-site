@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PracticalBench — leaderboard</title>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header>
+  <h1>PracticalBench</h1>
+  <p class="tagline">Reliability of getting work done — verified outcomes, trajectories, judgment.</p>
+  <p class="banner">All models run on the same PracticalBench harness. The verifier is independent of the agent (clean environment, hidden oracles). No self-reported numbers.</p>
+</header>
+
+<main>
+  <section id="controls">
+    <span>Data snapshot: <b id="snapshot-date">—</b></span>
+    <span>Bank: <b id="bank-size">—</b> tasks</span>
+    <label>Compare: <select id="compare-a"></select> vs <select id="compare-b"></select></label>
+    <button id="clear-compare">clear</button>
+  </section>
+
+  <section id="leaderboard">
+    <h2>Leaderboard</h2>
+    <table id="lb-table">
+      <thead>
+        <tr>
+          <th data-key="model">Model</th>
+          <th data-key="reliability">Reliability (95% CI)</th>
+          <th data-key="avg_cost_usd">Avg cost</th>
+          <th data-key="avg_steps">Steps</th>
+          <th data-key="avg_wall_sec">Wall</th>
+          <th data-key="cost_per_pass_usd">Cost/pass</th>
+          <th data-key="judgment">Judgment</th>
+          <th data-key="edge_case_coverage">Edge cov.</th>
+          <th data-key="failure_profile">Failure profile</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <p class="footnote">Per-family N&lt;10 is labeled noise. Win/tie only when the CI of the difference excludes 0.</p>
+  </section>
+
+  <section id="scatter">
+    <h2>Efficiency frontier — quality vs cost</h2>
+    <svg id="scatter-svg" viewBox="0 0 560 380" role="img" aria-label="reliability vs cost scatter"></svg>
+  </section>
+
+  <section id="detail">
+    <h2>Model detail</h2>
+    <div id="detail-panel"><p class="muted">Click a model row to inspect.</p></div>
+  </section>
+</main>
+
+<footer>
+  <a href="data/leaderboard.json" target="_blank">Raw data (JSON)</a> ·
+  <a href="methodology.md">Methodology</a> ·
+  <a href="https://github.com/SylphxAI/practical-bench">Source repo</a>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
