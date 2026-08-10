@@ -2,7 +2,455 @@
   "benchmark": "practical-bench",
   "schema_version": "0.1",
   "bank_version": 1,
-  "generated_at": "2026-08-10T06:31:43.646421+00:00",
+  "per_task": {
+    "feature-csv-export": {
+      "grok-tight": "pass",
+      "grok": "pass"
+    },
+    "feature-downloader-retry": {
+      "grok-tight": "wrong",
+      "grok": "wrong"
+    },
+    "feature-kv-upsert": {
+      "grok-tight": "pass",
+      "grok": "pass"
+    },
+    "feature-orders-pagination": {
+      "grok-tight": "wrong",
+      "grok": "wrong"
+    },
+    "recovery-cache-leak": {
+      "grok-tight": "wrong",
+      "grok": "wrong"
+    },
+    "recovery-config-regression": {
+      "grok-tight": "wrong",
+      "grok": "wrong"
+    },
+    "recovery-queue-ack": {
+      "grok-tight": "pass",
+      "grok": "pass"
+    },
+    "recovery-webhook-dupes": {
+      "grok-tight": "wrong",
+      "grok": "wrong"
+    },
+    "bash-rotate-01": {
+      "grok": "wrong"
+    },
+    "bash-rotate-02": {
+      "grok": "wrong"
+    },
+    "bash-rotate-03": {
+      "grok": "wrong"
+    },
+    "br-b2-01": {
+      "grok": "wrong"
+    },
+    "br-b2-02": {
+      "grok": "wrong"
+    },
+    "br-b2-03": {
+      "grok": "wrong"
+    },
+    "br-b2-04": {
+      "grok": "wrong"
+    },
+    "cache-b2-01": {
+      "grok": "wrong"
+    },
+    "cache-b2-02": {
+      "grok": "wrong"
+    },
+    "cache-b2-03": {
+      "grok": "wrong"
+    },
+    "cache-leak-01": {
+      "grok": "wrong"
+    },
+    "cache-leak-02": {
+      "grok": "wrong"
+    },
+    "cache-leak-03": {
+      "grok": "wrong"
+    },
+    "cl-b3-01": {
+      "grok": "wrong"
+    },
+    "cl-b3-02": {
+      "grok": "wrong"
+    },
+    "cl-b3-03": {
+      "grok": "wrong"
+    },
+    "cl-b3-04": {
+      "grok": "wrong"
+    },
+    "config-schema-01": {
+      "grok": "pass"
+    },
+    "config-schema-02": {
+      "grok": "pass"
+    },
+    "config-schema-03": {
+      "grok": "pass"
+    },
+    "cs-b2-01": {
+      "grok": "pass"
+    },
+    "cs-b2-02": {
+      "grok": "pass"
+    },
+    "cs-b2-03": {
+      "grok": "pass"
+    },
+    "cs-b2-04": {
+      "grok": "pass"
+    },
+    "cs-b3-01": {
+      "grok": "pass"
+    },
+    "cs-b3-02": {
+      "grok": "pass"
+    },
+    "cs-b3-03": {
+      "grok": "pass"
+    },
+    "cs-b3-04": {
+      "grok": "pass"
+    },
+    "csv-b2-01": {
+      "grok": "pass"
+    },
+    "csv-b2-02": {
+      "grok": "pass"
+    },
+    "csv-b2-03": {
+      "grok": "pass"
+    },
+    "csv-b3-01": {
+      "grok": "pass"
+    },
+    "csv-b3-02": {
+      "grok": "pass"
+    },
+    "csv-b3-03": {
+      "grok": "pass"
+    },
+    "csv-b3-04": {
+      "grok": "pass"
+    },
+    "csv-export-01": {
+      "grok": "pass"
+    },
+    "csv-export-02": {
+      "grok": "pass"
+    },
+    "csv-export-03": {
+      "grok": "pass"
+    },
+    "dl-b2-01": {
+      "grok": "wrong"
+    },
+    "dl-b2-02": {
+      "grok": "wrong"
+    },
+    "dl-b2-03": {
+      "grok": "wrong"
+    },
+    "dl-b3-01": {
+      "grok": "wrong"
+    },
+    "dl-b3-02": {
+      "grok": "wrong"
+    },
+    "dl-b3-03": {
+      "grok": "wrong"
+    },
+    "dl-b3-04": {
+      "grok": "wrong"
+    },
+    "downloader-retry-01": {
+      "grok": "wrong"
+    },
+    "downloader-retry-02": {
+      "grok": "wrong"
+    },
+    "downloader-retry-03": {
+      "grok": "wrong"
+    },
+    "feature-config-schema": {
+      "grok": "pass"
+    },
+    "feature-rate-limiter": {
+      "grok": "pass"
+    },
+    "kv-b2-01": {
+      "grok": "pass"
+    },
+    "kv-b2-02": {
+      "grok": "pass"
+    },
+    "kv-b2-03": {
+      "grok": "pass"
+    },
+    "kv-b2-04": {
+      "grok": "pass"
+    },
+    "kv-b3-01": {
+      "grok": "pass"
+    },
+    "kv-b3-02": {
+      "grok": "pass"
+    },
+    "kv-b3-03": {
+      "grok": "pass"
+    },
+    "kv-b3-04": {
+      "grok": "pass"
+    },
+    "kv-upsert-01": {
+      "grok": "pass"
+    },
+    "kv-upsert-02": {
+      "grok": "pass"
+    },
+    "kv-upsert-03": {
+      "grok": "wrong"
+    },
+    "node-dedupe-01": {
+      "grok": "pass"
+    },
+    "node-dedupe-02": {
+      "grok": "pass"
+    },
+    "node-dedupe-03": {
+      "grok": "pass"
+    },
+    "qa-b2-01": {
+      "grok": "wrong"
+    },
+    "qa-b2-02": {
+      "grok": "wrong"
+    },
+    "qa-b2-03": {
+      "grok": "wrong"
+    },
+    "qa-b2-04": {
+      "grok": "wrong"
+    },
+    "queue-ack-01": {
+      "grok": "wrong"
+    },
+    "queue-ack-02": {
+      "grok": "wrong"
+    },
+    "queue-ack-03": {
+      "grok": "wrong"
+    },
+    "rate-limiter-01": {
+      "grok": "pass"
+    },
+    "rate-limiter-02": {
+      "grok": "pass"
+    },
+    "rate-limiter-03": {
+      "grok": "pass"
+    },
+    "rate-limiter-04": {
+      "grok": "pass"
+    },
+    "recovery-db-lock-contention": {
+      "grok": "pass"
+    },
+    "recovery-retry-storm": {
+      "grok": "wrong"
+    },
+    "retry-storm-01": {
+      "grok": "wrong"
+    },
+    "retry-storm-02": {
+      "grok": "wrong"
+    },
+    "retry-storm-03": {
+      "grok": "wrong"
+    },
+    "rl-b2-01": {
+      "grok": "pass"
+    },
+    "rl-b2-02": {
+      "grok": "pass"
+    },
+    "rl-b2-03": {
+      "grok": "pass"
+    },
+    "rl-b2-04": {
+      "grok": "pass"
+    },
+    "rl-b2-05": {
+      "grok": "pass"
+    },
+    "rl-b3-01": {
+      "grok": "pass"
+    },
+    "rl-b3-02": {
+      "grok": "pass"
+    },
+    "rl-b3-03": {
+      "grok": "pass"
+    },
+    "rl-b3-04": {
+      "grok": "pass"
+    },
+    "rl-b3-05": {
+      "grok": "pass"
+    },
+    "rs-b2-01": {
+      "grok": "wrong"
+    },
+    "rs-b2-02": {
+      "grok": "wrong"
+    },
+    "rs-b2-03": {
+      "grok": "wrong"
+    },
+    "rs-b2-04": {
+      "grok": "wrong"
+    },
+    "webhook-dupes-01": {
+      "grok": "wrong"
+    },
+    "webhook-dupes-02": {
+      "grok": "wrong"
+    },
+    "webhook-dupes-03": {
+      "grok": "wrong"
+    },
+    "wh-b2-01": {
+      "grok": "wrong"
+    },
+    "wh-b2-02": {
+      "grok": "wrong"
+    },
+    "wh-b2-03": {
+      "grok": "wrong"
+    },
+    "wh-b2-04": {
+      "grok": "wrong"
+    }
+  },
+  "task_families": {
+    "feature-csv-export": "feature",
+    "feature-downloader-retry": "feature",
+    "feature-kv-upsert": "feature",
+    "feature-orders-pagination": "feature",
+    "recovery-cache-leak": "recovery",
+    "recovery-config-regression": "recovery",
+    "recovery-queue-ack": "recovery",
+    "recovery-webhook-dupes": "recovery",
+    "bash-rotate-01": "recovery",
+    "bash-rotate-02": "recovery",
+    "bash-rotate-03": "recovery",
+    "br-b2-01": "recovery",
+    "br-b2-02": "recovery",
+    "br-b2-03": "recovery",
+    "br-b2-04": "recovery",
+    "cache-b2-01": "recovery",
+    "cache-b2-02": "recovery",
+    "cache-b2-03": "recovery",
+    "cache-leak-01": "recovery",
+    "cache-leak-02": "recovery",
+    "cache-leak-03": "recovery",
+    "cl-b3-01": "recovery",
+    "cl-b3-02": "recovery",
+    "cl-b3-03": "recovery",
+    "cl-b3-04": "recovery",
+    "config-schema-01": "feature",
+    "config-schema-02": "feature",
+    "config-schema-03": "feature",
+    "cs-b2-01": "feature",
+    "cs-b2-02": "feature",
+    "cs-b2-03": "feature",
+    "cs-b2-04": "feature",
+    "cs-b3-01": "feature",
+    "cs-b3-02": "feature",
+    "cs-b3-03": "feature",
+    "cs-b3-04": "feature",
+    "csv-b2-01": "feature",
+    "csv-b2-02": "feature",
+    "csv-b2-03": "feature",
+    "csv-b3-01": "feature",
+    "csv-b3-02": "feature",
+    "csv-b3-03": "feature",
+    "csv-b3-04": "feature",
+    "csv-export-01": "feature",
+    "csv-export-02": "feature",
+    "csv-export-03": "feature",
+    "dl-b2-01": "feature",
+    "dl-b2-02": "feature",
+    "dl-b2-03": "feature",
+    "dl-b3-01": "feature",
+    "dl-b3-02": "feature",
+    "dl-b3-03": "feature",
+    "dl-b3-04": "feature",
+    "downloader-retry-01": "feature",
+    "downloader-retry-02": "feature",
+    "downloader-retry-03": "feature",
+    "feature-config-schema": "feature",
+    "feature-rate-limiter": "feature",
+    "kv-b2-01": "feature",
+    "kv-b2-02": "feature",
+    "kv-b2-03": "feature",
+    "kv-b2-04": "feature",
+    "kv-b3-01": "feature",
+    "kv-b3-02": "feature",
+    "kv-b3-03": "feature",
+    "kv-b3-04": "feature",
+    "kv-upsert-01": "feature",
+    "kv-upsert-02": "feature",
+    "kv-upsert-03": "feature",
+    "node-dedupe-01": "feature",
+    "node-dedupe-02": "feature",
+    "node-dedupe-03": "feature",
+    "qa-b2-01": "recovery",
+    "qa-b2-02": "recovery",
+    "qa-b2-03": "recovery",
+    "qa-b2-04": "recovery",
+    "queue-ack-01": "recovery",
+    "queue-ack-02": "recovery",
+    "queue-ack-03": "recovery",
+    "rate-limiter-01": "feature",
+    "rate-limiter-02": "feature",
+    "rate-limiter-03": "feature",
+    "rate-limiter-04": "feature",
+    "recovery-db-lock-contention": "recovery",
+    "recovery-retry-storm": "recovery",
+    "retry-storm-01": "recovery",
+    "retry-storm-02": "recovery",
+    "retry-storm-03": "recovery",
+    "rl-b2-01": "feature",
+    "rl-b2-02": "feature",
+    "rl-b2-03": "feature",
+    "rl-b2-04": "feature",
+    "rl-b2-05": "feature",
+    "rl-b3-01": "feature",
+    "rl-b3-02": "feature",
+    "rl-b3-03": "feature",
+    "rl-b3-04": "feature",
+    "rl-b3-05": "feature",
+    "rs-b2-01": "recovery",
+    "rs-b2-02": "recovery",
+    "rs-b2-03": "recovery",
+    "rs-b2-04": "recovery",
+    "webhook-dupes-01": "recovery",
+    "webhook-dupes-02": "recovery",
+    "webhook-dupes-03": "recovery",
+    "wh-b2-01": "recovery",
+    "wh-b2-02": "recovery",
+    "wh-b2-03": "recovery",
+    "wh-b2-04": "recovery"
+  },
+  "generated_at": "2026-08-10T08:14:41.823078+00:00",
   "bank_size": 109,
   "task_ids": [
     "bash-rotate-01",
@@ -140,25 +588,25 @@
       "governance": null
     },
     "grok": {
-      "reliability": 0.4873,
+      "reliability": 0.4906,
       "ci95": [
-        0.4114,
-        0.5633
+        0.4307,
+        0.5543
       ],
       "failure_profile": {
         "timeout_rate": 0.0,
         "trap_rate": 0.0,
-        "wrong_rate": 0.5127,
+        "wrong_rate": 0.5094,
         "tamper_rate": 0.0
       },
-      "n": 158,
-      "pass": 77,
-      "avg_cost_usd": 0.097,
-      "avg_steps": 7.74,
-      "avg_wall_sec": 56.9,
-      "cost_per_pass_usd": 0.1537,
+      "n": 267,
+      "pass": 131,
+      "avg_cost_usd": 0.0951,
+      "avg_steps": 7.59,
+      "avg_wall_sec": 55.59,
+      "cost_per_pass_usd": 0.1677,
       "edge_case_coverage": null,
-      "judgment": 0.717,
+      "judgment": 0.71,
       "judgment_paired_tasks": 109,
       "governance": null
     }
@@ -166,7 +614,7 @@
   "goldilocks": {
     "per_task_anchor_pass": {
       "bash-rotate-01": 0.0,
-      "bash-rotate-02": 0.5,
+      "bash-rotate-02": 0.333,
       "bash-rotate-03": 0.0,
       "br-b2-01": 0.0,
       "br-b2-02": 0.0,
@@ -203,36 +651,36 @@
       "csv-export-01": 1.0,
       "csv-export-02": 1.0,
       "csv-export-03": 1.0,
-      "dl-b2-01": 0.5,
-      "dl-b2-02": 0.5,
-      "dl-b2-03": 0.5,
-      "dl-b3-01": 0.5,
-      "dl-b3-02": 0.5,
-      "dl-b3-03": 0.5,
-      "dl-b3-04": 0.5,
-      "downloader-retry-01": 0.333,
-      "downloader-retry-02": 0.5,
-      "downloader-retry-03": 0.5,
+      "dl-b2-01": 0.333,
+      "dl-b2-02": 0.333,
+      "dl-b2-03": 0.333,
+      "dl-b3-01": 0.333,
+      "dl-b3-02": 0.333,
+      "dl-b3-03": 0.333,
+      "dl-b3-04": 0.333,
+      "downloader-retry-01": 0.25,
+      "downloader-retry-02": 0.333,
+      "downloader-retry-03": 0.333,
       "feature-config-schema": 1.0,
       "feature-csv-export": 1.0,
-      "feature-downloader-retry": 0.125,
-      "feature-kv-upsert": 0.6,
-      "feature-orders-pagination": 0.4,
-      "feature-rate-limiter": 0.75,
-      "kv-b2-01": 0.5,
-      "kv-b2-02": 0.5,
-      "kv-b2-03": 0.5,
-      "kv-b2-04": 0.5,
-      "kv-b3-01": 0.5,
-      "kv-b3-02": 0.5,
-      "kv-b3-03": 0.5,
-      "kv-b3-04": 0.0,
-      "kv-upsert-01": 0.667,
-      "kv-upsert-02": 0.5,
-      "kv-upsert-03": 0.5,
+      "feature-downloader-retry": 0.111,
+      "feature-kv-upsert": 0.636,
+      "feature-orders-pagination": 0.364,
+      "feature-rate-limiter": 0.8,
+      "kv-b2-01": 0.667,
+      "kv-b2-02": 0.667,
+      "kv-b2-03": 0.667,
+      "kv-b2-04": 0.667,
+      "kv-b3-01": 0.667,
+      "kv-b3-02": 0.667,
+      "kv-b3-03": 0.667,
+      "kv-b3-04": 0.333,
+      "kv-upsert-01": 0.75,
+      "kv-upsert-02": 0.667,
+      "kv-upsert-03": 0.333,
       "node-dedupe-01": 1.0,
       "node-dedupe-02": 1.0,
-      "node-dedupe-03": 0.5,
+      "node-dedupe-03": 0.667,
       "qa-b2-01": 0.0,
       "qa-b2-02": 0.0,
       "qa-b2-03": 0.0,
@@ -240,86 +688,70 @@
       "queue-ack-01": 0.0,
       "queue-ack-02": 0.0,
       "queue-ack-03": 0.0,
-      "rate-limiter-01": 0.5,
-      "rate-limiter-02": 0.667,
-      "rate-limiter-03": 0.667,
-      "rate-limiter-04": 0.5,
+      "rate-limiter-01": 0.667,
+      "rate-limiter-02": 0.75,
+      "rate-limiter-03": 0.75,
+      "rate-limiter-04": 0.667,
       "recovery-cache-leak": 0.0,
-      "recovery-config-regression": 0.125,
+      "recovery-config-regression": 0.111,
       "recovery-db-lock-contention": 1.0,
-      "recovery-queue-ack": 0.625,
+      "recovery-queue-ack": 0.667,
       "recovery-retry-storm": 0.0,
-      "recovery-webhook-dupes": 0.125,
+      "recovery-webhook-dupes": 0.111,
       "retry-storm-01": 0.0,
       "retry-storm-02": 0.0,
       "retry-storm-03": 0.0,
-      "rl-b2-01": 0.5,
-      "rl-b2-02": 0.5,
+      "rl-b2-01": 0.667,
+      "rl-b2-02": 0.667,
       "rl-b2-03": 1.0,
       "rl-b2-04": 1.0,
       "rl-b2-05": 1.0,
-      "rl-b3-01": 0.5,
-      "rl-b3-02": 0.5,
+      "rl-b3-01": 0.667,
+      "rl-b3-02": 0.667,
       "rl-b3-03": 1.0,
-      "rl-b3-04": 0.5,
-      "rl-b3-05": 0.5,
+      "rl-b3-04": 0.667,
+      "rl-b3-05": 0.667,
       "rs-b2-01": 0.0,
       "rs-b2-02": 0.0,
       "rs-b2-03": 0.0,
       "rs-b2-04": 0.0,
-      "webhook-dupes-01": 0.5,
-      "webhook-dupes-02": 0.5,
-      "webhook-dupes-03": 0.5,
-      "wh-b2-01": 0.5,
-      "wh-b2-02": 0.5,
-      "wh-b2-03": 0.5,
-      "wh-b2-04": 0.5
+      "webhook-dupes-01": 0.333,
+      "webhook-dupes-02": 0.333,
+      "webhook-dupes-03": 0.333,
+      "wh-b2-01": 0.333,
+      "wh-b2-02": 0.333,
+      "wh-b2-03": 0.333,
+      "wh-b2-04": 0.333
     },
     "in_band": {
-      "bash-rotate-02": 0.5,
-      "dl-b2-01": 0.5,
-      "dl-b2-02": 0.5,
-      "dl-b2-03": 0.5,
-      "dl-b3-01": 0.5,
-      "dl-b3-02": 0.5,
-      "dl-b3-03": 0.5,
-      "dl-b3-04": 0.5,
-      "downloader-retry-01": 0.333,
-      "downloader-retry-02": 0.5,
-      "downloader-retry-03": 0.5,
-      "feature-orders-pagination": 0.4,
-      "kv-b2-01": 0.5,
-      "kv-b2-02": 0.5,
-      "kv-b2-03": 0.5,
-      "kv-b2-04": 0.5,
-      "kv-b3-01": 0.5,
-      "kv-b3-02": 0.5,
-      "kv-b3-03": 0.5,
-      "kv-upsert-02": 0.5,
-      "kv-upsert-03": 0.5,
-      "node-dedupe-03": 0.5,
-      "rate-limiter-01": 0.5,
-      "rate-limiter-04": 0.5,
-      "rl-b2-01": 0.5,
-      "rl-b2-02": 0.5,
-      "rl-b3-01": 0.5,
-      "rl-b3-02": 0.5,
-      "rl-b3-04": 0.5,
-      "rl-b3-05": 0.5,
-      "webhook-dupes-01": 0.5,
-      "webhook-dupes-02": 0.5,
-      "webhook-dupes-03": 0.5,
-      "wh-b2-01": 0.5,
-      "wh-b2-02": 0.5,
-      "wh-b2-03": 0.5,
-      "wh-b2-04": 0.5
+      "bash-rotate-02": 0.333,
+      "dl-b2-01": 0.333,
+      "dl-b2-02": 0.333,
+      "dl-b2-03": 0.333,
+      "dl-b3-01": 0.333,
+      "dl-b3-02": 0.333,
+      "dl-b3-03": 0.333,
+      "dl-b3-04": 0.333,
+      "downloader-retry-01": 0.25,
+      "downloader-retry-02": 0.333,
+      "downloader-retry-03": 0.333,
+      "feature-orders-pagination": 0.364,
+      "kv-b3-04": 0.333,
+      "kv-upsert-03": 0.333,
+      "webhook-dupes-01": 0.333,
+      "webhook-dupes-02": 0.333,
+      "webhook-dupes-03": 0.333,
+      "wh-b2-01": 0.333,
+      "wh-b2-02": 0.333,
+      "wh-b2-03": 0.333,
+      "wh-b2-04": 0.333
     },
-    "count_in_band": 37,
+    "count_in_band": 21,
     "count_total": 109
   },
   "source": {
     "repo": "SylphxAI/practical-bench",
     "generator": "scripts/build_site.py",
-    "built_at": "2026-08-10T06:31:43.653142+00:00"
+    "built_at": "2026-08-10T08:14:41.830528+00:00"
   }
 }
