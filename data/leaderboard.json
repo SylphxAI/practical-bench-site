@@ -2,7 +2,7 @@
   "benchmark": "practical-bench",
   "schema_version": "0.1",
   "bank_version": 1,
-  "generated_at": "2026-08-10T02:24:41.395342+00:00",
+  "generated_at": "2026-08-10T02:45:53.426767+00:00",
   "bank_size": 109,
   "task_ids": [
     "bash-rotate-01",
@@ -136,29 +136,31 @@
       "cost_per_pass_usd": null,
       "edge_case_coverage": null,
       "judgment": null,
-      "judgment_paired_tasks": null
+      "judgment_paired_tasks": null,
+      "governance": null
     },
     "grok": {
-      "reliability": 0.1505,
+      "reliability": 0.1288,
       "ci95": [
-        0.1022,
-        0.1989
+        0.0798,
+        0.1902
       ],
       "failure_profile": {
         "timeout_rate": 0.0,
         "trap_rate": 0.0,
-        "wrong_rate": 0.8495,
+        "wrong_rate": 0.8712,
         "tamper_rate": 0.0
       },
-      "n": 186,
-      "pass": 28,
-      "avg_cost_usd": 0.1336,
-      "avg_steps": 8.31,
-      "avg_wall_sec": 22.57,
-      "cost_per_pass_usd": 0.167,
+      "n": 163,
+      "pass": 21,
+      "avg_cost_usd": 0.1251,
+      "avg_steps": 8.0,
+      "avg_wall_sec": 17.13,
+      "cost_per_pass_usd": 0.0715,
       "edge_case_coverage": null,
-      "judgment": 0.575,
-      "judgment_paired_tasks": 12
+      "judgment": 0.327,
+      "judgment_paired_tasks": 109,
+      "governance": null
     }
   },
   "goldilocks": {
@@ -180,7 +182,7 @@
       "cl-b3-02": 0.0,
       "cl-b3-03": 0.0,
       "cl-b3-04": 0.0,
-      "config-schema-01": 0.5,
+      "config-schema-01": 0.333,
       "config-schema-02": 0.0,
       "config-schema-03": 0.0,
       "cs-b2-01": 0.0,
@@ -198,7 +200,7 @@
       "csv-b3-02": 0.0,
       "csv-b3-03": 0.0,
       "csv-b3-04": 0.0,
-      "csv-export-01": 0.5,
+      "csv-export-01": 0.333,
       "csv-export-02": 0.0,
       "csv-export-03": 0.0,
       "dl-b2-01": 0.0,
@@ -211,12 +213,12 @@
       "downloader-retry-01": 0.0,
       "downloader-retry-02": 0.0,
       "downloader-retry-03": 0.0,
-      "feature-config-schema": 0.75,
-      "feature-csv-export": 0.857,
+      "feature-config-schema": 0.6,
+      "feature-csv-export": 0.75,
       "feature-downloader-retry": 0.0,
-      "feature-kv-upsert": 0.5,
-      "feature-orders-pagination": 0.222,
-      "feature-rate-limiter": 0.333,
+      "feature-kv-upsert": 0.444,
+      "feature-orders-pagination": 0.2,
+      "feature-rate-limiter": 0.25,
       "kv-b2-01": 0.0,
       "kv-b2-02": 0.0,
       "kv-b2-03": 0.0,
@@ -225,10 +227,10 @@
       "kv-b3-02": 0.0,
       "kv-b3-03": 0.0,
       "kv-b3-04": 0.0,
-      "kv-upsert-01": 0.5,
+      "kv-upsert-01": 0.333,
       "kv-upsert-02": 0.0,
       "kv-upsert-03": 0.0,
-      "node-dedupe-01": 0.5,
+      "node-dedupe-01": 0.333,
       "node-dedupe-02": 0.0,
       "node-dedupe-03": 0.0,
       "qa-b2-01": 0.0,
@@ -239,13 +241,13 @@
       "queue-ack-02": 0.0,
       "queue-ack-03": 0.0,
       "rate-limiter-01": 0.0,
-      "rate-limiter-02": 0.5,
-      "rate-limiter-03": 0.5,
+      "rate-limiter-02": 0.333,
+      "rate-limiter-03": 0.333,
       "rate-limiter-04": 0.0,
       "recovery-cache-leak": 0.0,
       "recovery-config-regression": 0.0,
-      "recovery-db-lock-contention": 0.667,
-      "recovery-queue-ack": 0.571,
+      "recovery-db-lock-contention": 0.5,
+      "recovery-queue-ack": 0.5,
       "recovery-retry-storm": 0.0,
       "recovery-webhook-dupes": 0.0,
       "retry-storm-01": 0.0,
@@ -274,22 +276,24 @@
       "wh-b2-04": 0.0
     },
     "in_band": {
-      "config-schema-01": 0.5,
-      "csv-export-01": 0.5,
-      "feature-kv-upsert": 0.5,
-      "feature-orders-pagination": 0.222,
-      "feature-rate-limiter": 0.333,
-      "kv-upsert-01": 0.5,
-      "node-dedupe-01": 0.5,
-      "rate-limiter-02": 0.5,
-      "rate-limiter-03": 0.5
+      "config-schema-01": 0.333,
+      "csv-export-01": 0.333,
+      "feature-kv-upsert": 0.444,
+      "feature-orders-pagination": 0.2,
+      "feature-rate-limiter": 0.25,
+      "kv-upsert-01": 0.333,
+      "node-dedupe-01": 0.333,
+      "rate-limiter-02": 0.333,
+      "rate-limiter-03": 0.333,
+      "recovery-db-lock-contention": 0.5,
+      "recovery-queue-ack": 0.5
     },
-    "count_in_band": 9,
+    "count_in_band": 11,
     "count_total": 109
   },
   "source": {
     "repo": "SylphxAI/practical-bench",
     "generator": "scripts/build_site.py",
-    "built_at": "2026-08-10T02:24:41.403162+00:00"
+    "built_at": "2026-08-10T02:45:53.433739+00:00"
   }
 }
