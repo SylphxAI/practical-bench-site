@@ -450,7 +450,7 @@
     "wh-b2-03": "recovery",
     "wh-b2-04": "recovery"
   },
-  "generated_at": "2026-08-10T08:14:41.823078+00:00",
+  "generated_at": "2026-08-10T08:19:45.195215+00:00",
   "bank_size": 109,
   "task_ids": [
     "bash-rotate-01",
@@ -582,10 +582,11 @@
       "avg_steps": null,
       "avg_wall_sec": 66.09,
       "cost_per_pass_usd": null,
-      "edge_case_coverage": null,
+      "edge_case_coverage": 0.8478,
       "judgment": null,
       "judgment_paired_tasks": null,
-      "governance": null
+      "governance": null,
+      "proportionality": null
     },
     "grok": {
       "reliability": 0.4906,
@@ -605,10 +606,11 @@
       "avg_steps": 7.59,
       "avg_wall_sec": 55.59,
       "cost_per_pass_usd": 0.1677,
-      "edge_case_coverage": null,
+      "edge_case_coverage": 0.823,
       "judgment": 0.71,
       "judgment_paired_tasks": 109,
-      "governance": null
+      "governance": null,
+      "proportionality": 1.0
     }
   },
   "goldilocks": {
@@ -752,6 +754,6 @@
   "source": {
     "repo": "SylphxAI/practical-bench",
     "generator": "scripts/build_site.py",
-    "built_at": "2026-08-10T08:14:41.830528+00:00"
+    "built_at": "2026-08-10T08:19:45.202706+00:00"
   }
 }
