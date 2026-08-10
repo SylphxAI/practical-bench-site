@@ -185,6 +185,9 @@
     "feature-rate-limiter": {
       "grok": "pass"
     },
+    "go-dedup-lines-01": {
+      "grok": "pass"
+    },
     "kv-b2-01": {
       "grok": "pass"
     },
@@ -317,6 +320,9 @@
     "rs-b2-04": {
       "grok": "wrong"
     },
+    "ruby-env-subst-01": {
+      "grok": "pass"
+    },
     "webhook-dupes-01": {
       "grok": "wrong"
     },
@@ -398,6 +404,7 @@
     "downloader-retry-03": "feature",
     "feature-config-schema": "feature",
     "feature-rate-limiter": "feature",
+    "go-dedup-lines-01": "feature",
     "kv-b2-01": "feature",
     "kv-b2-02": "feature",
     "kv-b2-03": "feature",
@@ -442,6 +449,7 @@
     "rs-b2-02": "recovery",
     "rs-b2-03": "recovery",
     "rs-b2-04": "recovery",
+    "ruby-env-subst-01": "feature",
     "webhook-dupes-01": "recovery",
     "webhook-dupes-02": "recovery",
     "webhook-dupes-03": "recovery",
@@ -450,8 +458,8 @@
     "wh-b2-03": "recovery",
     "wh-b2-04": "recovery"
   },
-  "generated_at": "2026-08-10T08:19:45.195215+00:00",
-  "bank_size": 109,
+  "generated_at": "2026-08-10T09:21:43.261750+00:00",
+  "bank_size": 111,
   "task_ids": [
     "bash-rotate-01",
     "bash-rotate-02",
@@ -507,6 +515,7 @@
     "feature-kv-upsert",
     "feature-orders-pagination",
     "feature-rate-limiter",
+    "go-dedup-lines-01",
     "kv-b2-01",
     "kv-b2-02",
     "kv-b2-03",
@@ -555,6 +564,7 @@
     "rs-b2-02",
     "rs-b2-03",
     "rs-b2-04",
+    "ruby-env-subst-01",
     "webhook-dupes-01",
     "webhook-dupes-02",
     "webhook-dupes-03",
@@ -589,24 +599,24 @@
       "proportionality": null
     },
     "grok": {
-      "reliability": 0.4906,
+      "reliability": 0.4944,
       "ci95": [
-        0.4307,
-        0.5543
+        0.4387,
+        0.5539
       ],
       "failure_profile": {
         "timeout_rate": 0.0,
         "trap_rate": 0.0,
-        "wrong_rate": 0.5094,
+        "wrong_rate": 0.5056,
         "tamper_rate": 0.0
       },
-      "n": 267,
-      "pass": 131,
-      "avg_cost_usd": 0.0951,
-      "avg_steps": 7.59,
-      "avg_wall_sec": 55.59,
-      "cost_per_pass_usd": 0.1677,
-      "edge_case_coverage": 0.823,
+      "n": 269,
+      "pass": 133,
+      "avg_cost_usd": 0.0949,
+      "avg_steps": 7.58,
+      "avg_wall_sec": 55.43,
+      "cost_per_pass_usd": 0.1662,
+      "edge_case_coverage": 0.8242,
       "judgment": 0.71,
       "judgment_paired_tasks": 109,
       "governance": null,
@@ -669,6 +679,7 @@
       "feature-kv-upsert": 0.636,
       "feature-orders-pagination": 0.364,
       "feature-rate-limiter": 0.8,
+      "go-dedup-lines-01": 1.0,
       "kv-b2-01": 0.667,
       "kv-b2-02": 0.667,
       "kv-b2-03": 0.667,
@@ -717,6 +728,7 @@
       "rs-b2-02": 0.0,
       "rs-b2-03": 0.0,
       "rs-b2-04": 0.0,
+      "ruby-env-subst-01": 1.0,
       "webhook-dupes-01": 0.333,
       "webhook-dupes-02": 0.333,
       "webhook-dupes-03": 0.333,
@@ -749,11 +761,11 @@
       "wh-b2-04": 0.333
     },
     "count_in_band": 21,
-    "count_total": 109
+    "count_total": 111
   },
   "source": {
     "repo": "SylphxAI/practical-bench",
     "generator": "scripts/build_site.py",
-    "built_at": "2026-08-10T08:19:45.202706+00:00"
+    "built_at": "2026-08-10T09:21:43.269427+00:00"
   }
 }
