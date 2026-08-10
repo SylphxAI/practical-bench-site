@@ -137,6 +137,25 @@ function modelCard(m, id) {
     n=${m.n ?? "—"} runs · avg cost ${fmt.usd(m.avg_cost_usd)} · ${fmt.num(m.avg_steps, 0)} steps · ${fmt.num(m.avg_wall_sec, 0)}s · cost/pass ${fmt.usd(m.cost_per_pass_usd)}</p>`;
 }
 
+function renderTasks() {
+  const pt = state.data.per_task || {};
+  const ids = models().map((m) => m.id);
+  const tbody = document.querySelector("#task-table tbody");
+  const head = document.querySelector("#task-table thead tr");
+  head.innerHTML = "<th>Task</th><th>Family</th>" +
+    ids.map((m) => `<th data-task-model="${m}">${m}</th>`).join("");
+  const rows = Object.keys(pt).sort().map((tid) => {
+    const fam = (state.data.task_families && state.data.task_families[tid]) || "?";
+    const cells = ids.map((m) => {
+      const o = pt[tid][m];
+      const cls = o === "pass" ? "good" : o === "trap" ? "bad" : o === "timeout" ? "bad" : "muted";
+      return `<td class="${cls}">${o || "—"}</td>`;
+    }).join("");
+    return `<tr><td>${tid}</td><td>${fam}</td>${cells}</tr>`;
+  }).join("");
+  tbody.innerHTML = rows;
+}
+
 document.querySelectorAll("#lb-table th").forEach((th) => {
   th.addEventListener("click", () => {
     const key = th.dataset.key;
@@ -146,4 +165,12 @@ document.querySelectorAll("#lb-table th").forEach((th) => {
   });
 });
 
+function postLoad() {
+  renderTasks();
+}
+const _origLoad = load;
+load = async function () {
+  await _origLoad();
+  postLoad();
+};
 load();
