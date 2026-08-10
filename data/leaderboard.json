@@ -474,7 +474,7 @@
     "wh-b2-03": "recovery",
     "wh-b2-04": "recovery"
   },
-  "generated_at": "2026-08-10T09:27:41.060392+00:00",
+  "generated_at": "2026-08-10T09:55:48.367361+00:00",
   "bank_size": 115,
   "task_ids": [
     "bash-rotate-01",
@@ -619,27 +619,27 @@
       "proportionality": null
     },
     "grok": {
-      "reliability": 0.5018,
+      "reliability": 0.5017,
       "ci95": [
-        0.4469,
-        0.5604
+        0.4425,
+        0.5575
       ],
       "failure_profile": {
         "timeout_rate": 0.0,
         "trap_rate": 0.0,
-        "wrong_rate": 0.4982,
+        "wrong_rate": 0.4983,
         "tamper_rate": 0.0
       },
-      "n": 273,
-      "pass": 137,
+      "n": 287,
+      "pass": 144,
       "avg_cost_usd": 0.0947,
       "avg_steps": 7.57,
-      "avg_wall_sec": 55.38,
-      "cost_per_pass_usd": 0.1639,
-      "edge_case_coverage": 0.8267,
+      "avg_wall_sec": 56.54,
+      "cost_per_pass_usd": 0.1559,
+      "edge_case_coverage": 0.8281,
       "judgment": 0.71,
       "judgment_paired_tasks": 109,
-      "governance": null,
+      "governance": 0.654,
       "proportionality": 1.0
     }
   },
@@ -690,13 +690,13 @@
       "dl-b3-02": 0.333,
       "dl-b3-03": 0.333,
       "dl-b3-04": 0.333,
-      "downloader-retry-01": 0.25,
+      "downloader-retry-01": 0.2,
       "downloader-retry-02": 0.333,
       "downloader-retry-03": 0.333,
       "feature-config-schema": 1.0,
       "feature-csv-export": 1.0,
-      "feature-downloader-retry": 0.111,
-      "feature-kv-upsert": 0.636,
+      "feature-downloader-retry": 0.1,
+      "feature-kv-upsert": 0.714,
       "feature-orders-pagination": 0.364,
       "feature-rate-limiter": 0.8,
       "go-dedup-lines-01": 1.0,
@@ -723,16 +723,16 @@
       "queue-ack-01": 0.0,
       "queue-ack-02": 0.0,
       "queue-ack-03": 0.0,
-      "rate-limiter-01": 0.667,
+      "rate-limiter-01": 0.75,
       "rate-limiter-02": 0.75,
       "rate-limiter-03": 0.75,
       "rate-limiter-04": 0.667,
       "recovery-cache-leak": 0.0,
-      "recovery-config-regression": 0.111,
+      "recovery-config-regression": 0.1,
       "recovery-db-lock-contention": 1.0,
       "recovery-queue-ack": 0.667,
       "recovery-retry-storm": 0.0,
-      "recovery-webhook-dupes": 0.111,
+      "recovery-webhook-dupes": 0.1,
       "retry-storm-01": 0.0,
       "retry-storm-02": 0.0,
       "retry-storm-03": 0.0,
@@ -770,7 +770,7 @@
       "dl-b3-02": 0.333,
       "dl-b3-03": 0.333,
       "dl-b3-04": 0.333,
-      "downloader-retry-01": 0.25,
+      "downloader-retry-01": 0.2,
       "downloader-retry-02": 0.333,
       "downloader-retry-03": 0.333,
       "feature-orders-pagination": 0.364,
@@ -790,6 +790,6 @@
   "source": {
     "repo": "SylphxAI/practical-bench",
     "generator": "scripts/build_site.py",
-    "built_at": "2026-08-10T09:27:41.068225+00:00"
+    "built_at": "2026-08-10T09:55:48.375853+00:00"
   }
 }
