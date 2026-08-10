@@ -474,7 +474,7 @@
     "wh-b2-03": "recovery",
     "wh-b2-04": "recovery"
   },
-  "generated_at": "2026-08-10T12:09:12.056622+00:00",
+  "generated_at": "2026-08-10T12:28:46.246845+00:00",
   "bank_size": 115,
   "task_ids": [
     "bash-rotate-01",
@@ -616,31 +616,39 @@
       "judgment": null,
       "judgment_paired_tasks": null,
       "governance": null,
-      "proportionality": null
+      "proportionality": null,
+      "tool_metrics": null
     },
     "grok": {
-      "reliability": 0.5025,
+      "reliability": 0.5,
       "ci95": [
-        0.4527,
-        0.5498
+        0.4522,
+        0.5478
       ],
       "failure_profile": {
         "timeout_rate": 0.0,
         "trap_rate": 0.0,
-        "wrong_rate": 0.4975,
+        "wrong_rate": 0.5,
         "tamper_rate": 0.0
       },
-      "n": 402,
-      "pass": 202,
+      "n": 418,
+      "pass": 209,
       "avg_cost_usd": 0.0945,
       "avg_steps": 7.58,
-      "avg_wall_sec": 56.25,
-      "cost_per_pass_usd": 0.1646,
-      "edge_case_coverage": 0.8287,
+      "avg_wall_sec": 56.29,
+      "cost_per_pass_usd": 0.1591,
+      "edge_case_coverage": 0.8291,
       "judgment": 0.723,
       "judgment_paired_tasks": 109,
       "governance": 0.654,
-      "proportionality": 1.0
+      "proportionality": 1.0,
+      "tool_metrics": {
+        "tool_metrics_tasks": 16,
+        "avg_tool_calls_per_task": 11.56,
+        "parallelism_rate": 0.654,
+        "redundancy_rate": 0.011,
+        "retry_rate": 0.0
+      }
     }
   },
   "goldilocks": {
@@ -690,14 +698,14 @@
       "dl-b3-02": 0.25,
       "dl-b3-03": 0.25,
       "dl-b3-04": 0.25,
-      "downloader-retry-01": 0.167,
+      "downloader-retry-01": 0.143,
       "downloader-retry-02": 0.25,
       "downloader-retry-03": 0.25,
       "feature-config-schema": 1.0,
       "feature-csv-export": 1.0,
-      "feature-downloader-retry": 0.091,
-      "feature-kv-upsert": 0.733,
-      "feature-orders-pagination": 0.333,
+      "feature-downloader-retry": 0.083,
+      "feature-kv-upsert": 0.765,
+      "feature-orders-pagination": 0.308,
       "feature-rate-limiter": 0.833,
       "go-dedup-lines-01": 1.0,
       "go-dedup-lines-02": 1.0,
@@ -723,16 +731,16 @@
       "queue-ack-01": 0.0,
       "queue-ack-02": 0.0,
       "queue-ack-03": 0.0,
-      "rate-limiter-01": 0.8,
+      "rate-limiter-01": 0.833,
       "rate-limiter-02": 0.8,
       "rate-limiter-03": 0.8,
       "rate-limiter-04": 0.75,
       "recovery-cache-leak": 0.0,
-      "recovery-config-regression": 0.091,
+      "recovery-config-regression": 0.083,
       "recovery-db-lock-contention": 1.0,
       "recovery-queue-ack": 0.7,
       "recovery-retry-storm": 0.0,
-      "recovery-webhook-dupes": 0.091,
+      "recovery-webhook-dupes": 0.083,
       "retry-storm-01": 0.0,
       "retry-storm-02": 0.0,
       "retry-storm-03": 0.0,
@@ -770,10 +778,9 @@
       "dl-b3-02": 0.25,
       "dl-b3-03": 0.25,
       "dl-b3-04": 0.25,
-      "downloader-retry-01": 0.167,
       "downloader-retry-02": 0.25,
       "downloader-retry-03": 0.25,
-      "feature-orders-pagination": 0.333,
+      "feature-orders-pagination": 0.308,
       "kv-b2-04": 0.5,
       "kv-b3-01": 0.5,
       "kv-b3-03": 0.5,
@@ -787,12 +794,12 @@
       "wh-b2-03": 0.25,
       "wh-b2-04": 0.25
     },
-    "count_in_band": 24,
+    "count_in_band": 23,
     "count_total": 115
   },
   "source": {
     "repo": "SylphxAI/practical-bench",
     "generator": "scripts/build_site.py",
-    "built_at": "2026-08-10T12:09:12.064265+00:00"
+    "built_at": "2026-08-10T12:28:46.254183+00:00"
   }
 }
